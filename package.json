@@ -55,8 +55,8 @@
     "yup": "^1.4.0"
   },
   "scripts": {
-    "start": "concurrently \"npm run server\" \"npm run client\"",
-    "build": "react-scripts --openssl-legacy-provider build",
+    "start": "node init && concurrently \"npm run server\" \"npm run client\"",
+    "build": "node init && react-scripts --openssl-legacy-provider build",
     "eject": "react-scripts eject",
     "client": "react-scripts start",
     "server": "node ./api/server.js"
